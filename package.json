@@ -29,6 +29,6 @@
   },
   "scripts": {
     "format": "prettier --write \"**/*.ts\" && eslint \"**/*.ts\" --fix",
-    "build": "bun run build.ts && npm version $TAG && npm publish ./dist"
+    "build": "bun run build.ts && npm publish ./dist"
   }
 }
