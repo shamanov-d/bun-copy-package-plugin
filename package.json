@@ -1,0 +1,34 @@
+{
+  "name": "bun-copy-package-plugin",
+  "version": "2025.4.7",
+  "description": "Plugin to copy files in bun build step",
+  "module": "index.ts",
+  "type": "module",
+  "author": "shamanov-d",
+  "license": "MIT",
+  "types": "./src/index.d.ts",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "require": "./src/index.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shamanov-d/bun-copy-package-plugin.git"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "bun-plugin-dts": "^0.3.0",
+    "typescript": "^5",
+    "eslint": "^9.31.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "prettier": "^3.0.0"
+  },
+  "scripts": {
+    "format": "prettier --write \"**/*.ts\" && eslint \"**/*.ts\" --fix",
+    "build": "bun run build.ts && npm version $TAG && npm publish ./dist"
+  }
+}
